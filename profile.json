@@ -9,30 +9,30 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "William Marston engineered one of the earliest forms of the polygraph in the early 1900`s. Later he went on to create the comic strip Wonder Woman, a story about a displaced Amazon princess who forces anyone caught in her magic lasso to tell the truth",
-    "fact_date": "2026-11-28",
-    "commits": 43,
+    "fact": "The longest place-name still in use is: Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiakitnatahu, a New Zealand hill.",
+    "fact_date": "2026-11-29",
+    "commits": 60,
     "langs": [
       [
         "TypeScript",
-        72
+        71
       ],
       [
         "Python",
-        11
-      ],
-      [
-        "Jupyter Notebook",
-        8
+        10
       ],
       [
         "CSS",
-        6
+        9
+      ],
+      [
+        "Jupyter Notebook",
+        7
       ]
     ],
     "mood": "lazy",
     "season": "autumn",
     "holiday": "none",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   }
 }
