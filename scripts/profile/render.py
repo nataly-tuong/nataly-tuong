@@ -293,7 +293,7 @@ def build(cfg):
             f'<text x="24" y="{card_top + 40}" font-family="{MONO}" font-size="10" letter-spacing="1.5" fill="#878581">CURRENTLY BUILDING</text>'
             f'<text x="24" y="{card_top + 74}" font-family="{SANS}" font-size="22" font-weight="300" letter-spacing="-0.4" fill="#d4d0c9">{proj_line}</text>')
     fact = (f'<rect x="0.5" y="{fact_top + 0.5}" width="{WIDTH - 1}" height="{fact_h - 1}" rx="10" fill="#141414" stroke="#d4d0c9" stroke-opacity="0.15"/>'
-            f'<text x="24" y="{fact_top + 30}" font-family="{MONO}" font-size="10" letter-spacing="1.5" fill="#878581">FUN FACT OF THE DAY</text>'
+            f'<text x="24" y="{fact_top + 30}" font-family="{MONO}" font-size="10" letter-spacing="1.5" fill="#878581">FUN CAT FACT OF THE DAY</text>'
             + ''.join(f'<text x="24" y="{fact_top + 62 + 24 * i}" font-family="{SANS}" font-size="15" font-weight="300" letter-spacing="-0.3" fill="#d4d0c9">{escape(l)}</text>'
                       for i, l in enumerate(fact_lines)))
     rac = raccoon(cfg['mood'], cfg['season'], cfg['holiday'], cfg['langs'])

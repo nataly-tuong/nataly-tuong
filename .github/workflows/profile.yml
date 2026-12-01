@@ -6,19 +6,19 @@ on:
   workflow_dispatch:
     inputs:
       project:
-        description: "Currently building (project name)"
+        description: "Currently building (leave blank to keep the saved value)"
         required: false
       tagline:
-        description: "Tagline after the project name"
+        description: "Tagline after the project name (leave blank to keep the saved value)"
         required: false
       season:
-        description: "auto, spring, summer, autumn, winter"
+        description: "auto, spring, summer, autumn, winter (leave blank to keep the saved value)"
         required: false
       holiday:
-        description: "auto, none, halloween, thanksgiving, christmas, newyear, lunarnewyear, valentines, birthday"
+        description: "auto, none, halloween, thanksgiving, christmas, newyear, lunarnewyear, valentines, birthday (leave blank to keep the saved value)"
         required: false
       mood:
-        description: "auto, sleeping, lazy, happy, hyped"
+        description: "auto, sleeping, lazy, happy, hyped (leave blank to keep the saved value)"
         required: false
       new_fact:
         description: "Fetch a new fun fact"

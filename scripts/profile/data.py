@@ -101,5 +101,11 @@ HOLIDAY_LINES = {'halloween': 'happy halloween', 'thanksgiving': 'happy thanksgi
 
 
 def fun_fact():
-    r = _get('https://uselessfacts.jsph.pl/api/v2/facts/random?language=en')
-    return r['text'].strip()
+    """Return a deliberately low-risk profile fact.
+
+    The old general-purpose endpoint occasionally returned adult content. This
+    one is limited to cat facts, keeping the daily card playful and suitable
+    for a public profile.
+    """
+    r = _get('https://catfact.ninja/fact')
+    return r['fact'].strip()
