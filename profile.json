@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "Approximately 24 cat skins can make a coat.",
-    "fact_date": "2026-12-01",
+    "fact": "If your cat snores, or rolls over on his back to expose his belly, it means he trusts you.",
+    "fact_date": "2026-12-03",
     "commits": 77,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "none",
-    "date": "2026-12-01"
+    "date": "2026-12-03"
   }
 }
