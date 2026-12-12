@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "Cats have 30 vertebrae (humans have 33 vertebrae during early development; 26 after the sacral and coccygeal regions fuse)",
-    "fact_date": "2026-12-11",
+    "fact": "Tylenol and chocolate are both poisionous to cats.",
+    "fact_date": "2026-12-12",
     "commits": 4,
     "langs": [
       [
@@ -32,7 +32,7 @@
     ],
     "mood": "lazy",
     "season": "winter",
-    "holiday": "none",
-    "date": "2026-12-11"
+    "holiday": "christmas",
+    "date": "2026-12-12"
   }
 }
