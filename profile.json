@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "Tylenol and chocolate are both poisionous to cats.",
-    "fact_date": "2026-12-12",
+    "fact": "All cats need taurine in their diet to avoid blindness. Cats must also have fat in their diet as they are unable to produce it on their own.",
+    "fact_date": "2026-12-13",
     "commits": 4,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "christmas",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   }
 }
