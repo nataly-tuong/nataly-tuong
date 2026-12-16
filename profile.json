@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "In just 7 years, one un-spayed female cat and one un-neutered male cat and their offspring can result in 420,000 kittens.",
-    "fact_date": "2026-12-15",
+    "fact": "Cats can jump up to 7 times their tail length.",
+    "fact_date": "2026-12-16",
     "commits": 1,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "christmas",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   }
 }
