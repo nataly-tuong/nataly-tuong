@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "Cats can jump up to 7 times their tail length.",
-    "fact_date": "2026-12-16",
+    "fact": "Cats respond better to women than to men, probably due to the fact that women's voices have a higher pitch.",
+    "fact_date": "2026-12-17",
     "commits": 1,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "christmas",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   }
 }
