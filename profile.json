@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "Cats respond better to women than to men, probably due to the fact that women's voices have a higher pitch.",
-    "fact_date": "2026-12-17",
+    "fact": "Most cats give birth to a litter of between one and nine kittens. The largest known litter ever produced was 19 kittens, of which 15 survived.",
+    "fact_date": "2026-12-18",
     "commits": 1,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "christmas",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   }
 }
