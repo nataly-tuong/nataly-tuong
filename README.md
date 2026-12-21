@@ -1,3 +1,3 @@
 <!-- profile:start -->
-<a href="https://github.com/nataly-tuong"><img src="https://raw.githubusercontent.com/nataly-tuong/nataly-tuong/main/assets/profile.svg?v=d16aa08c5ced" width="820" alt="Hi, I'm Nataly ദ്ദി ˉ͈̀꒳ˉ͈́ )✧ Currently building tripsatchel." /></a>
+<a href="https://github.com/nataly-tuong"><img src="https://raw.githubusercontent.com/nataly-tuong/nataly-tuong/main/assets/profile.svg?v=db876657b37c" width="820" alt="Hi, I'm Nataly ദ്ദി ˉ͈̀꒳ˉ͈́ )✧ Currently building tripsatchel." /></a>
 <!-- profile:end -->
