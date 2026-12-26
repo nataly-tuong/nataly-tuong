@@ -9,9 +9,9 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "The Cat Fanciers Association (CFA) recognizes 44 breeds of cats.",
-    "fact_date": "2026-12-25",
-    "commits": 4,
+    "fact": "The cheetah is the world's fastest land mammal. It can run at speeds of up to 70 miles an hour (113 kilometers an hour).",
+    "fact_date": "2026-12-26",
+    "commits": 0,
     "langs": [
       [
         "TypeScript",
@@ -32,7 +32,7 @@
     ],
     "mood": "lazy",
     "season": "winter",
-    "holiday": "christmas",
-    "date": "2026-12-25"
+    "holiday": "newyear",
+    "date": "2026-12-26"
   }
 }
