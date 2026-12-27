@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "The cheetah is the world's fastest land mammal. It can run at speeds of up to 70 miles an hour (113 kilometers an hour).",
-    "fact_date": "2026-12-26",
+    "fact": "Cats have about 130,000 hairs per square inch (20,155 hairs per square centimeter).",
+    "fact_date": "2026-12-27",
     "commits": 0,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "newyear",
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   }
 }
