@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "Cats have about 130,000 hairs per square inch (20,155 hairs per square centimeter).",
-    "fact_date": "2026-12-27",
+    "fact": "It may take as long as 2 weeks for a kitten to be able to hear well.  Their eyes usually open between 7 and 10 days, but sometimes it happens in as little as 2 days.",
+    "fact_date": "2026-12-28",
     "commits": 0,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "newyear",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   }
 }
