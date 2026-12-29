@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "It may take as long as 2 weeks for a kitten to be able to hear well.  Their eyes usually open between 7 and 10 days, but sometimes it happens in as little as 2 days.",
-    "fact_date": "2026-12-28",
+    "fact": "A cat will tremble or shiver when it is in extreme pain.",
+    "fact_date": "2026-12-29",
     "commits": 0,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "newyear",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   }
 }
