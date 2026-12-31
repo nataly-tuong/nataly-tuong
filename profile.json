@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "An adult lion's roar can be heard up to five miles (eight kilometers) away.",
-    "fact_date": "2026-12-30",
+    "fact": "Cats' hearing is much more sensitive than humans and dogs.",
+    "fact_date": "2026-12-31",
     "commits": 0,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "newyear",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   }
 }
