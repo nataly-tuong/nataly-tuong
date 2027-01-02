@@ -9,8 +9,8 @@
   "holiday": "auto",
   "birthday": null,
   "_last": {
-    "fact": "Cats can predict earthquakes. We humans are not 100% sure how they do it. There are several different theories.",
-    "fact_date": "2027-01-01",
+    "fact": "Of all the species of cats, the domestic cat is the only species able to hold its tail vertically while walking. All species of wild cats hold their tail horizontally or tucked between their legs while walking.",
+    "fact_date": "2027-01-02",
     "commits": 0,
     "langs": [
       [
@@ -33,6 +33,6 @@
     "mood": "lazy",
     "season": "winter",
     "holiday": "newyear",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   }
 }
